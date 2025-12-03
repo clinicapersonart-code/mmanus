@@ -1,0 +1,8 @@
+{
+  "name": "Clone IA M-ANUS",
+  "description": "Uma interface de agente de IA poderosa que combina orquestração baseada em chat com um editor visual de fluxo de trabalho baseado em nós, inspirado em agentes de pesquisa autônomos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
